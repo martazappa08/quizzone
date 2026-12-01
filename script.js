@@ -15,10 +15,10 @@ function board(){const r=rank(),tb=el('table');tb.append(el('tr','',null,['#','G
 
 // ====== CONFIGURAZIONE FIREBASE: incolla qui i dati del tuo progetto ======
 const FIREBASE_CONFIG={
- apiKey:"INCOLLA_API_KEY",
- authDomain:"INCOLLA_PROJECT_ID.firebaseapp.com",
- projectId:"INCOLLA_PROJECT_ID",
- appId:"INCOLLA_APP_ID"
+ apiKey:"AIzaSyDuLIuHh6hZDE4dbOCW_lI4n6jprp2zcME",
+ authDomain:"quizzone-504fd.firebaseapp.com",
+ projectId:"quizzone-504fd",
+ appId:"1:430849882710:web:07159175c68fc5d88359f7"
 };
 // =========================================================================
 
