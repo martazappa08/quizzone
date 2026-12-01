@@ -1,0 +1,18 @@
+:root{--bg:#d9bf8c;--paper:#f3e3b8;--ink:#3b2412;--accent:#8a2b1a;--edge:#9a7035;--ok:#3d6b2a;--bad:#9a2a1a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#3a2a18;--paper:#5a4527;--ink:#f6e7c1;--accent:#ffb073;--edge:#c19a55;--ok:#a9d68a;--bad:#ff9a85}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,var(--paper) 0,var(--bg) 100%);color:var(--ink);font:19px/1.45 'IM Fell English',Georgia,serif;display:flex;justify-content:center;padding:16px}
+#app{width:100%;max-width:720px;background:radial-gradient(ellipse at 30% 20%,var(--paper),var(--bg) 160%);border:3px double var(--edge);border-radius:14px;padding:24px 20px;box-shadow:0 8px 28px #0006,inset 0 0 60px #7a4e1a55;height:fit-content}
+h1,h2{font-family:Cinzel,Georgia,serif;text-align:center;color:var(--accent);margin:.2em 0 .5em}h1{font-size:1.8rem}h2{font-size:1.25rem}
+button{font:inherit;color:var(--ink);background:var(--paper);border:2px solid var(--edge);border-radius:8px;padding:10px 14px;cursor:pointer;width:100%;margin:5px 0;text-align:left}
+button:hover:not(:disabled){background:var(--accent);color:var(--paper)}button:disabled{opacity:.6;cursor:default}
+button.go{text-align:center;font-family:Cinzel,serif;background:var(--accent);color:#fff6dc}
+button.sel{background:var(--accent);color:#fff6dc}
+input,textarea{font:inherit;width:100%;padding:10px;border:2px solid var(--edge);border-radius:8px;background:#fff8e455;color:var(--ink)}
+textarea{height:300px;font:13px monospace}
+.c{text-align:center}.q{font-size:1.3rem;margin:12px 0}.muted{opacity:.75;font-size:.9rem}
+table{width:100%;border-collapse:collapse;margin:8px 0}td,th{border-bottom:1px solid var(--edge);padding:6px 4px;text-align:left}
+.ok{color:var(--ok);font-weight:bold}.bad{color:var(--bad);font-weight:bold}
+#qr{display:flex;justify-content:center;background:#fff;padding:10px;width:fit-content;margin:10px auto;border-radius:8px}
+.code{font:800 2rem Cinzel,serif;letter-spacing:.2em;text-align:center}
+.me{background:#8a2b1a33}
